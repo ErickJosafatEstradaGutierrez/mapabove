@@ -24,7 +24,7 @@
 #          script: |
 #            echo "--- Conectado al VPS ---"
             
-#            cd /home/SergioAldavalde/app
+#            cd /home/ErickEstrada/app
 
 #            echo "--- Actualizando imagen desde GHCR ---"
 #            # Login al registry (opcional, pero recomendado)
@@ -68,7 +68,7 @@ jobs:
           script: |
             echo "--- Conectado al VPS ---"
             
-            cd /home/SergioAldavalde/app
+            cd /home/ErickEstrada/app
 
             echo "--- Login GHCR ---"
             echo "${{ secrets.REGISTRY_TOKEN }}" | docker login ghcr.io -u "${{ secrets.REGISTRY_USER }}" --password-stdin
